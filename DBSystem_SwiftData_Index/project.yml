@@ -1,0 +1,30 @@
+name: DBSystem_SwiftData_Index
+options:
+  bundleIdPrefix: com.jeje
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+targets:
+  DBSystem_SwiftData_Index:
+    type: application
+    platform: iOS
+    sources:
+      - path: DBSystem_SwiftData_Index
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jeje.DBSystemSwiftDataIndex
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        SWIFT_VERSION: "5.10"
+        ENABLE_PREVIEWS: YES
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+schemes:
+  DBSystem_SwiftData_Index:
+    build:
+      targets:
+        DBSystem_SwiftData_Index: all
